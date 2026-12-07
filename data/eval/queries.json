@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "type": "keyword",
+    "query": "stimulated emission",
+    "expected": [
+      "pdf/physics_guide.pdf"
+    ],
+    "page": 1
+  },
+  {
+    "id": 2,
+    "type": "keyword",
+    "query": "INV-1042",
+    "expected": [
+      "pdf/inventory_manual.pdf"
+    ],
+    "page": 42
+  },
+  {
+    "id": 3,
+    "type": "keyword",
+    "query": "round robin",
+    "expected": [
+      "pdf/operating_systems.pdf"
+    ],
+    "page": 3
+  },
+  {
+    "id": 4,
+    "type": "keyword",
+    "query": "hydraulic pressure sensor",
+    "expected": [
+      "pdf/maintenance_manual.pdf"
+    ],
+    "page": 37
+  },
+  {
+    "id": 5,
+    "type": "keyword",
+    "query": "March 15",
+    "expected": [
+      "docx/scholarship_record.docx"
+    ]
+  },
+  {
+    "id": 6,
+    "type": "semantic",
+    "query": "How can I protect my account using an extra verification step?",
+    "expected": [
+      "pdf/cybersecurity_guide.pdf"
+    ],
+    "page": 1
+  },
+  {
+    "id": 7,
+    "type": "semantic",
+    "query": "Which communication method ensures information arrives correctly and in sequence?",
+    "expected": [
+      "pdf/networking_guide.pdf"
+    ],
+    "page": 1
+  },
+  {
+    "id": 8,
+    "type": "semantic",
+    "query": "How can computers represent the meaning of information using numbers?",
+    "expected": [
+      "pdf/artificial_intelligence_guide.pdf"
+    ],
+    "page": 1
+  },
+  {
+    "id": 9,
+    "type": "semantic",
+    "query": "How do we check whether separate software modules work together?",
+    "expected": [
+      "pdf/software_testing.pdf"
+    ],
+    "page": 2
+  },
+  {
+    "id": 10,
+    "type": "semantic",
+    "query": "How much money must I pay upfront as security before renting?",
+    "expected": [
+      "docx/rental_record.docx"
+    ]
+  },
+  {
+    "id": 11,
+    "type": "semantic",
+    "query": "How can I gradually make my workouts more challenging?",
+    "expected": [
+      "pdf/fitness_guide.pdf"
+    ]
+  },
+  {
+    "id": 12,
+    "type": "semantic",
+    "query": "When should I attend the practice job interview?",
+    "expected": [
+      "docx/resume_record.docx"
+    ]
+  },
+  {
+    "id": 13,
+    "type": "tamil",
+    "query": "மாணவர்களுக்கு மாதிரி தேர்வு எப்போது?",
+    "expected": [
+      "tamil/education.txt"
+    ]
+  },
+  {
+    "id": 14,
+    "type": "tamil",
+    "query": "விவசாயத்தில் தண்ணீரை எப்படி சேமிப்பது?",
+    "expected": [
+      "tamil/agriculture.txt",
+      "pdf/agriculture_guide.pdf"
+    ]
+  },
+  {
+    "id": 15,
+    "type": "tamil",
+    "query": "நூலக புத்தகத்தை எத்தனை நாட்கள் வைத்திருக்கலாம்?",
+    "expected": [
+      "tamil/library.txt"
+    ]
+  },
+  {
+    "id": 16,
+    "type": "tanglish",
+    "query": "Bus kaalaila ethana manikku kilambum?",
+    "expected": [
+      "tamil/transport.txt"
+    ]
+  },
+  {
+    "id": 17,
+    "type": "tanglish",
+    "query": "Startup ku evlo budget irukku?",
+    "expected": [
+      "docx/business_record.docx"
+    ]
+  },
+  {
+    "id": 18,
+    "type": "tanglish",
+    "query": "Python coding exam eppo?",
+    "expected": [
+      "docx/python_record.docx"
+    ]
+  },
+  {
+    "id": 19,
+    "type": "no_answer",
+    "query": "What is the passport number of the company director?",
+    "expected": []
+  },
+  {
+    "id": 20,
+    "type": "no_answer",
+    "query": "What is the recipe for chocolate ice cream?",
+    "expected": []
+  }
+]

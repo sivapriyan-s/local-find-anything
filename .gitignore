@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Node.js
+node_modules/
+dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local search indexes and private documents
+data/index/
+data/private/
+models/
+*.sqlite
+*.sqlite3
+*.faiss
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+Python Programming - Checklist
+
+Practice list comprehensions and dictionary operations.
