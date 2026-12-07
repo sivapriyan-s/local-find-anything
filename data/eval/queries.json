@@ -141,7 +141,7 @@
     "type": "tanglish",
     "query": "Startup ku evlo budget irukku?",
     "expected": [
-      "docx/business_record.docx"
+      "pdf/business_guide.pdf"
     ]
   },
   {
